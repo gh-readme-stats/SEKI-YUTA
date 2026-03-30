@@ -5,15 +5,15 @@
 <!-- ![Visitors](https://visitor-badge.glitch.me/badge?page_id=SEKI-YUTA&left_color=gray&right_color=blue) -->
 
 <!--
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEKI-YUTA&layout=donut&langs_count=8&theme=react&hide=html,tex,CMake,C++)](https://github.com/anuraghazra/github-readme-stats)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEKI-YUTA&show_icons=true&theme=react)
+[![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=SEKI-YUTA&layout=donut&langs_count=8&theme=react&hide=html,tex,CMake,C++)](https://github.com/anuraghazra/github-readme-stats)
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=SEKI-YUTA&show_icons=true&theme=react)
 -->
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SEKI-YUTA&theme=react)
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=SEKI-YUTA)](https://github.com/ryo-ma/github-profile-trophy)
 
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEKI-YUTA&layout=donut&langs_count=8&theme=react&hide=html,tex,CMake,C++)] -->
+<!-- [![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=SEKI-YUTA&layout=donut&langs_count=8&theme=react&hide=html,tex,CMake,C++)] -->
 
 個人開発で主にモバイルアプリを開発しています。
 Androidネイティブで開発することが一番多いです。
